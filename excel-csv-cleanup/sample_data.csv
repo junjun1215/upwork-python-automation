@@ -1,0 +1,7 @@
+Name, Email,Phone ,  Join Date,Amount,Notes
+John Doe, john@example.com ,(555) 123-4567, 01/15/2024,$1,250.50,Active
+John Doe, john@example.com ,(555) 123-4567, 01/15/2024,$1,250.50,Active
+Jane Smith, jane@test.com ,555-987-6543, 2024/03/22,£ 3,400.00,
+Bob Johnson,,555-111-2222, March 5 2024,$500,
+ALICE WONG, alice@demo.com , , ,$2,100.00,null
+  Charlie Brown  , charlie@sample.com,(555) 999-0000,12-31-2023,$  750.99,N/A
